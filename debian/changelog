@@ -1,3 +1,12 @@
+zfs-linux (2.4.5-1) unstable; urgency=high
+
+  * New upstream version 2.4.5.
+    - Fix DKMS builds against Linux 7.3 (Closes: #1151447).
+  * d/symbols: update libzpool7linux for OpenZFS 2.4.5.
+  * zfs-test: depend directly on ksh93u+m.
+
+ -- Shengqi Chen <harry@debian.org>  Fri, 04 Dec 2026 14:03:21 +0800
+
 zfs-linux (2.4.4-1~bpo13+1) trixie-backports; urgency=medium
 
   * Rebuild for trixie-backports.
