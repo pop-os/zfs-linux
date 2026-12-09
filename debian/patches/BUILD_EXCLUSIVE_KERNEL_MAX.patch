@@ -1,0 +1,12 @@
+Index: zfs-linux/scripts/dkms.mkconf
+===================================================================
+--- zfs-linux.orig/scripts/dkms.mkconf	2026-12-09 21:52:36.764179550 +0100
++++ zfs-linux/scripts/dkms.mkconf	2026-12-09 21:54:14.652280334 +0100
+@@ -28,6 +28,7 @@
+ PACKAGE_CONFIG="${pkgcfg}"
+ NO_WEAK_MODULES="yes"
+ BUILD_EXCLUSIVE_KERNEL_MIN="${linux_min}"
++BUILD_EXCLUSIVE_KERNEL_MAX="7.3.999"
+ PRE_BUILD="configure
+   --disable-dependency-tracking
+   --prefix=/usr
